@@ -13,6 +13,9 @@
       ],
       "defaultConfiguration": "production",
       "options": {
+        "stylePreprocessorOptions": {
+          "includePaths": ["packages/uikit/src"]
+        },
         "outputPath": "dist/apps/admin",
         "browser": "apps/admin/src/main.ts",
         "tsConfig": "apps/admin/tsconfig.app.json",

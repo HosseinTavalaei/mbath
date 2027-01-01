@@ -8,11 +8,12 @@
   "targets": {
     "build": {
       "executor": "@angular/build:application",
-      "outputs": [
-        "{options.outputPath}"
-      ],
+      "outputs": ["{options.outputPath}"],
       "defaultConfiguration": "production",
       "options": {
+        "stylePreprocessorOptions": {
+          "includePaths": ["packages/uikit/src"]
+        },
         "outputPath": "dist/apps/customer",
         "browser": "apps/customer/src/main.ts",
         "tsConfig": "apps/customer/tsconfig.app.json",
@@ -23,9 +24,7 @@
             "input": "apps/customer/public"
           }
         ],
-        "styles": [
-          "apps/customer/src/styles.scss"
-        ]
+        "styles": ["apps/customer/src/styles.scss"]
       },
       "configurations": {
         "production": {
@@ -77,9 +76,7 @@
       "readyWhen": {
         "signal": true
       },
-      "dependsOn": [
-        "build"
-      ],
+      "dependsOn": ["build"],
       "executor": "@nx/web:file-server",
       "options": {
         "buildTarget": "customer:build",
