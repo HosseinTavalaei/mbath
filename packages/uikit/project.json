@@ -1,0 +1,13 @@
+{
+  "name": "uikit",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "packages/uikit/src",
+  "prefix": "lib",
+  "projectType": "library",
+  "tags": [
+    "scope:shared",
+    "type:ui"
+  ],
+  "// targets": "to see all targets run: nx show project uikit --web",
+  "targets": {}
+}
